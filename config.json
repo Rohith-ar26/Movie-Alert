@@ -1,9 +1,9 @@
 {
   "detector": "venue_date",
-  "movie": "Avengers: Doomsday",
+  "movie": "Dune: Part Three",
   "requested_date": "20261217",
-  "venue_code": "RAKK",
-  "venue_label": "Rakki Cinemas: OMR, Kelambakkam",
-  "url_template": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526287/{date}",
+  "venue_code": "PALAZZO",
+  "venue_label": "PVR: Palazzo, The Nexus Vijaya Mall",
+  "url_template": "https://in.bookmyshow.com/movies/chennai/dune-part-three/buytickets/ET00526290/20261219",
   "min_references": 10
 }
